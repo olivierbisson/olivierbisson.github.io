@@ -15,11 +15,17 @@
 
 % Encoding
 \usepackage[utf8]{inputenc}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{newunicodechar}
+  \newunicodechar{’}{\textquoteright}
+  \newunicodechar{œ}{\oe}
+\fi
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 
 % Layout
-\usepackage[scale=0.90]{geometry}
+\usepackage[hscale=0.90,vscale=0.94]{geometry}
 \setlength{\hintscolumnwidth}{2.7cm}
 
 % Links
@@ -99,10 +105,10 @@
 
 \cvitem{2026}{\textbf{O. Bisson}, D. Loiseaux, X. Pennec.
 \emph{On the Geometry of Low Rank Correlation Matrices}.
-\href{https://arxiv.org/abs/2610.28475}{\mbox{arXiv:2610.28475}}.}
+\href{https://arxiv.org/abs/2610.28475}{\mbox{arXiv:2610.28475}}, 100 pp.}
 
 \cvitem{2025}{\textbf{O. Bisson}, X. Pennec. \emph{Isometries and Quotient Geometry for Log-Euclidean Matrix Metrics}.
-\mbox{Under review.} \href{https://arxiv.org/abs/2511.13380}{arXiv:2511.13380} (posted as \emph{Log-Euclidean Lie Groups}).}
+\mbox{Under review.} \href{https://arxiv.org/abs/2511.13380}{arXiv:2511.13380} (posted as \emph{Log-Euclidean Lie Groups}). 40~pp.}
 
 \section{Journal papers}
 
